@@ -1,44 +1,46 @@
-# Nock
+# Nockwork
 
-**Nock, an offline content automation production studio.**
+**Your content production studio.**
 
-Nock is a Windows desktop app by [Humind Creatives](https://www.humindcreatives.com) that turns a monthly social calendar spreadsheet into finished, on-brand designs. It uses your own design templates and an AI model stored on your computer, so it works with no internet connection and no cloud subscription.
+Nockwork turns the content plan in your spreadsheet into a month of finished social posts. Use your own design templates and approve every design before you post. It runs on your Windows computer, even offline, with no AI credits to buy.
 
-> **The free private alpha is open.** We're inviting a small group of testers to use Nock for free and tell us what works and what doesn't. [Join the alpha](#join-the-free-private-alpha)
+Nockwork is made by [Humind Creatives](https://www.humindcreatives.com).
+
+> **Want a license key? Sign up first for 30 days of free testing.** You need a key to open Nockwork. Keys go out by email from January 1, 2027. [Sign up here](https://www.humindcreatives.com/nockwork)
+
+[Watch the film](https://youtu.be/2p3Wam55GJ4)
 
 ---
 
-## Why Nock
+## How to get your license key
 
-- **Offline by design.** Your copy, templates and client work stay on your machine. Nothing is sent to someone else's servers.
-- **Local AI.** The AI model is stored and runs on your computer. No per-image credits, no monthly AI bill.
-- **Your templates, filled for you.** Map a template once, and every row of your calendar becomes a finished design in its own post folder.
-- **Built by a designer.** Nock comes from a brand identity studio that produces social content every month and wanted a faster way to do it.
+1. **Sign up** at [humindcreatives.com/nockwork](https://www.humindcreatives.com/nockwork).
+2. **Check your email.** We send your license key from January 1, 2027.
+3. **Enter the key** when you open Nockwork, and start your 30 days of free testing.
+
+The alpha is for Windows only for now.
+
+## Why Nockwork
+
+- **One spreadsheet, a full month.** Plan your posts in rows and make the designs in one run.
+- **Your templates, filled for you.** Set up a template once and use it for many posts.
+- **Every size you need.** A post, a story and a banner can come from the same row.
+- **AI on your computer.** The built-in AI works offline, so there are no credits to buy.
+- **You approve everything.** Review and fix each design before you post it.
 
 ## How it works
 
-1. **Upload your social calendar.** Column names don't matter. Nock reads each column by what it contains (copy, dates, keywords, sizes).
-2. **Map a template.** Tell Nock which part of the design is the headline, the caption and so on.
-3. **Run the calendar.** Each row becomes a post folder with a filled design, a preview and a notes file.
-4. **Review and approve.** Check every export, ask the local AI for new copy where needed, and re-run.
-
-## What works today
-
-- Social calendar upload and month view
-- Post folders and previews for every row
-- Static posts through Adobe Illustrator
-- PDF carousels
-- Animated posts through Adobe After Effects
-- Word documents
-- Long-form page layouts from InDesign files (preview and fill)
-
-More apps are scripted and being tested. See the [roadmap](ROADMAP.md).
+1. **Upload your content calendar.** Nockwork reads the copy, dates and sizes in your spreadsheet.
+2. **Choose your templates.** Show Nockwork where the headline, caption and other parts go.
+3. **Run the calendar.** Each row becomes a finished design in its own folder.
+4. **Review and approve.** Check every design, fix what you need and run it again.
 
 ## Who it's for
 
-- Social media and content teams producing a month of posts at a time
-- Designers and small studios who want to automate repeat layouts
-- Teams that can't send client work to online tools
+- Social media managers making a full month of posts
+- Small businesses keeping their pages active
+- Designers filling one template for many posts
+- Agencies making content for several brands
 
 ## What you need
 
@@ -48,27 +50,13 @@ More apps are scripted and being tested. See the [roadmap](ROADMAP.md).
 | Graphics | NVIDIA GPU, 4 GB VRAM | NVIDIA GPU, 6 GB VRAM or more |
 | Memory | 16 GB RAM | 16 GB RAM or more |
 | Storage | 20 GB free for the app and AI models | SSD |
-| Design apps | Adobe Illustrator for static posts | Illustrator and After Effects |
 
-Nock also includes a built-in Creative Studio for people without Adobe.
+Nockwork fills templates made in the design and office programs you already have. You can also design templates in Nockwork Studio, which is built in.
 
-## Join the free private alpha
+## Questions
 
-Alpha testers get Nock free during the alpha, including the local AI models, and a direct line to shape what we build next.
-
-**To join, email [hello@humindcreatives.com](mailto:hello@humindcreatives.com?subject=Nock%20alpha%20tester)** with the subject "Nock alpha tester" and tell us:
-
-1. Your role (designer, social media manager, agency, other)
-2. Your computer's graphics card and how much VRAM it has
-3. Which Adobe apps you use, if any
-4. What you'd want Nock to make for you
-
-We'll reply with next steps and the installer. Spots are limited so we can support every tester properly.
-
-## Progress
-
-Nock is in active development. Follow along in the [changelog](CHANGELOG.md).
+Email [hello@humindcreatives.com](mailto:hello@humindcreatives.com?subject=Nockwork%20alpha). You can also see the [roadmap](ROADMAP.md) and the [changelog](CHANGELOG.md).
 
 ---
 
-© 2026 Humind Creatives. All rights reserved. Nock is proprietary software; this repository holds project information only, not the app's source code.
+© 2026 Humind Creatives. All rights reserved. Nockwork is proprietary software. This page holds project information only, not the app's source code.

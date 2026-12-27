@@ -1,4 +1,4 @@
-# Nock roadmap
+# Nockwork roadmap
 
 What's working, what's next, and what's further out. Plans can change based on what alpha testers tell us.
 
@@ -11,7 +11,7 @@ What's working, what's next, and what's further out. Plans can change based on w
 - Word documents
 - InDesign page layouts: read, preview and fill, with extra pages added when the copy runs long
 - Review flow: pending, under review, new copy from the local AI, approved
-- Built-in Creative Studio for people without Adobe
+- Built-in Nockwork Studio for people without Adobe
 
 ## Next
 
